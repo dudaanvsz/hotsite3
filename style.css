@@ -1,0 +1,277 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Instrument Sans', sans-serif;
+  background-color: #f8fbff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Banner com logo à esquerda */
+.banner {
+  background-image: url("img/banner.png"); 
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 100px 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+
+}
+
+.banner img.logo {
+  width: 220px;
+  height: auto;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.1rem;
+  margin: 0;
+  text-align: center;
+}
+
+/* ====== INTEGRANTES (AJUSTADO) ====== */
+.integrantes {
+  text-align: center;
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.integrantes h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #004a91;
+  margin-bottom: 40px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  align-items: center;         /* alinha imagem e texto verticalmente */
+  justify-content: flex-start; /* mantém imagem e texto lado a lado */
+  gap: 20px;
+  background-color: rgb(229, 250, 255);
+  padding: 25px 10px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  width: 105%;
+  max-width: 430px;
+  min-height: 130px;           /* garante altura uniforme */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #b3d4ff;
+  flex-shrink: 0;              /* evita que a imagem deforme */
+  display: block;
+}
+
+.info {
+  text-align: left;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 5px;
+}
+
+.info p {
+  font-size: 1rem;
+  color: #004a91;
+  word-break: break-word;
+}
+
+/* Sobre o Projeto */
+.sobre {
+  background-color: rgb(229, 250, 255);
+  padding: 60px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.sobre h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #004a91;
+}
+
+.sobre p {
+  max-width: 900px;
+  margin: 10px auto;
+  font-size: 1rem;
+  color: #003366;
+ text-align: justify !important;
+  text-justify: inter-word;
+}
+
+.sobre-flex {
+  display: grid;
+  grid-template-columns: 1fr 260px; /* texto | imagem */
+  gap: 40px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+  align-items: center;    /* centraliza verticalmente texto + imagem */
+  justify-content: center;/* centraliza o grupo na página */
+
+}
+
+
+
+.sobre-flex > p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #003366;
+  text-align: justify !important;
+  text-justify: inter-word;/* garante centralização dentro da coluna do texto */
+}
+
+.ap {
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(130, 0, 33, 0.2);
+  display: block;
+  justify-self: end; /* mantém a imagem à direita da sua coluna */
+  align-self: center;
+  margin: 0;
+}
+
+
+
+
+.funcionamento {
+  background: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.funcionamento h2 {
+  font-size: 2rem;
+  color: #004a91;
+  margin-bottom: 30px;
+}
+
+.accordion {
+  max-width: 900px;
+  margin: 0 auto;
+   text-align: justify !important;
+  text-justify: inter-word;
+}
+
+.accordion-item {
+  background-color: rgb(229, 250, 255);
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.accordion-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+.accordion-header {
+  padding: 20px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #003366;
+}
+
+.accordion-content {
+  padding: 0 20px 20px 20px;
+  display: none;
+  color: #004a91;
+}
+
+.accordion-content img {
+  width: 200px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* Botões */
+.acesso, .download {
+  text-align: center;
+  padding: 70px 20px;
+  background: #f8fbff;
+}
+
+.acesso h2, .download h2 {
+  font-size: 2rem;
+  color: #004a91;
+  margin-bottom: 10px;
+}
+
+.acesso p, .download p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #003366;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #3b86e0;
+}
+
+/* Rodapé */
+footer {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
